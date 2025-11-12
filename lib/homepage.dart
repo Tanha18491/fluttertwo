@@ -16,7 +16,6 @@ class HomePage extends StatelessWidget {
         ],
       ),
 
-      // Proper Drawer
       drawer: Drawer(
         child: ListView(
           padding: EdgeInsets.zero,
@@ -129,7 +128,6 @@ class HomePage extends StatelessWidget {
 
               const SizedBox(height: 20),
 
-              // Image (make sure you declared it in pubspec.yaml)
               Image.asset('images/flutter.jpg', height: 100),
             ],
           ),
